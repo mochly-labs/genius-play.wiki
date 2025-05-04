@@ -1,15 +1,13 @@
-# 🎮 Genius Play! - Minigame de Passa ou Repassa 🎮
-
-Um minigame insano de **Passa ou Repassa** com suporte a **Arduino** e jogabilidade em dupla!  
+Um minigame de **Passa ou Repassa** com suporte a **Arduino** com botões físicos!
 Atualizado em **Abril-Maio de 2025** com novo visual, novo sistema de perguntas, e performance otimizada!
 
-> ⚠️ **Versão ALPHA** — bugs podem aparecer do nada... cuidado! 🐛💥
+> ⚠️ **Versão ALPHA** — bugs podem aparecer do nada... cuidado!
 
 ---
 
 ## ✨ Destaques
 
-- Compatível com Arduino (botões físicos! wow! 🤖🔘)
+- Compatível com Arduino (botões físicos!)
 - Modo quiz com perguntas personalizadas!
 - Editor visual de questionários!
 - Novo design interativo e divertido!
