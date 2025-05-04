@@ -38,8 +38,7 @@ Tem também instruções detalhadas pra usar com Arduino na aba correspondente �
 - [Como Rodar 🛠️](./🛠%EF%B8%8F-Como-Rodar)
 - [Instalação no Arduino 🤖](./🤖-Instalação-no-Arduino)
 - [Fiação e Pinos 🔌](./🔌-Fiação-e-Pinos)
-- [Editor de Questionários ✍️](./Editor-de-Questionarios)
-- [Como Jogar 🎮](./Como-Jogar)
+- [Como Jogar 🎮](./🎮-Como-Jogar)
 
 ---
 
