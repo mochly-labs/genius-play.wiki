@@ -1,5 +1,3 @@
-# 🤖 Instalação no Arduino
-
 Para jogar com botões físicos é preciso configurar seu Arduino!
 
 ---
