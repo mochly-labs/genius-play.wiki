@@ -1,5 +1,3 @@
-# 🛠️ Como Rodar
-
 Você pode jogar o Genius Play de duas formas: com a versão pronta ou compilando você mesmo! 🌟
 
 ---
