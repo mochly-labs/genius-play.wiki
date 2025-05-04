@@ -1,7 +1,8 @@
 Um minigame de **Passa ou Repassa** com suporte a **Arduino** com botões físicos!
 Atualizado em **Abril-Maio de 2025** com novo visual, novo sistema de perguntas, e performance otimizada!
 
-> ⚠️ **Versão ALPHA** — bugs podem aparecer do nada... cuidado!
+> [!WARNING]
+> **Versão ALPHA** — bugs podem aparecer do nada... cuidado!
 
 ---
 
