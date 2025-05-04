@@ -35,7 +35,7 @@ Tem também instruções detalhadas pra usar com Arduino na aba correspondente �
 ## 📚 Outras Páginas da Wiki
 
 - [Como Rodar 🛠️](./🛠%EF%B8%8F-Como-Rodar)
-- [Instalação no Arduino 🤖](./Arduino)
+- [Instalação no Arduino 🤖](./🤖-Instalação-no-Arduino)
 - [Fiação e Pinos 🔌](./Fiação)
 - [Editor de Questionários ✍️](./Editor-de-Questionarios)
 - [Como Jogar 🎮](./Como-Jogar)
