@@ -1,25 +1,21 @@
-<p>Conecte os botões e luzes no seu Arduino com carinho e atenção! Aqui vai o esquema intuitivo de ligação: 🧠✨</p>
-<hr>
-<h2>🎮 Botões (Entrada)</h2>
+<html><head></head><body><h1>Esquema de Ligação — Botões</h1>
+<h2>Pinos</h2>
 
-Função | Pino Arduino
+Botão | Pino Arduino
 -- | --
-Botão Time 1 | 7
-Botão Time 2 | 8
-Botão Reset | 2
+Time 1 | 7
+Time 2 | 8
+Reset | 2
 
 
-<hr>
-<h2>🧰 Dicas de Montagem</h2>
-<ul>
-<li>
-<p>Use <strong>protoboard</strong> para testar sem solda.</p>
-</li>
-<li>
-<p>Marque os fios com etiquetas para não confundir.</p>
-</li>
-<li>
-<p>Verifique tudo duas vezes antes de ligar!</p>
-</li>
-</ul>
-<p>Pronto! Com tudo ligado, o pareador deve conseguir detectar os botões!</p>
+<h2>Como montar</h2>
+<p>Cada botão vai entre o pino digital correspondente e o GND. Se estiver usando resistor de pull-up interno (<code>INPUT_PULLUP</code> no código), não precisa de resistor externo — só ligar o botão direto do pino ao GND.</p>
+<p>Ordem sugerida:</p>
+<ol>
+<li>Monte tudo na protoboard antes de qualquer solda.</li>
+<li>Ligue um fio de cada botão ao pino indicado na tabela.</li>
+<li>Ligue o outro terminal de cada botão ao GND.</li>
+<li>Etiquete os fios (Time 1, Time 2, Reset) pra não trocar na hora de testar.</li>
+<li>Confira as ligações antes de energizar o Arduino.</li>
+</ol>
+<p>Com isso conectado, o código já deve reconhecer os três botões sem problema.</p></body></html>
