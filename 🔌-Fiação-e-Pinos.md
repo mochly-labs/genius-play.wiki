@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Esquema de Ligação — Botões</h1>
+<html><head></head><body><h1>Esquema de Ligação: Botões</h1>
 <h2>Pinos</h2>
 
 Botão | Pino Arduino
